@@ -1,0 +1,17 @@
+{
+  "dpi": {
+    "description": "PNG 渲染 DPI (96=标准, 144=高清, 192=超清)。宽度固定 1280px, 高度按内容自适应",
+    "type": "int",
+    "default": 96
+  },
+  "quality": {
+    "description": "图片质量 (1-100, 占位)",
+    "type": "int",
+    "default": 90
+  },
+  "max_width": {
+    "description": "可选: 图片宽度超过此值才缩放 (px)。0=不缩放, 完全按 1280px 输出",
+    "type": "int",
+    "default": 0
+  }
+}

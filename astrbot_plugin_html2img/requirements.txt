@@ -1,0 +1,15 @@
+# AstrBot 插件: html2img (v1.4.0 - 强制 1280px 宽 + 高度自适应)
+#
+# 系统依赖 (apt, 见 install.sh / deploy 脚本):
+#   fonts-noto-cjk      - 中文字体
+#   fonts-wqy-microhei  - 备用中文字体
+#   libpango-1.0-0      - weasyprint 依赖
+#   libpangoft2-1.0-0   - weasyprint 字体依赖
+#   libharfbuzz0b       - weasyprint 文字 shaping
+#   libfontconfig1      - weasyprint 字体配置
+#
+# Python 依赖 (pip):
+weasyprint>=60.0
+pymupdf>=1.20.0
+pillow>=9.0
+numpy>=1.20.0

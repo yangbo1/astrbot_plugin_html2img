@@ -1,0 +1,5 @@
+name: html2img
+author: Mavis
+description: HTML 渲染成图片 (LLM 工具, 强制 1280px 宽, 高度自适应, 基于 weasyprint + PyMuPDF)
+version: 1.4.0
+repo: https://github.com/yangbo1/astrbot_plugin_html2img
